@@ -1,4 +1,3 @@
-## Sobre mim
 
   Sou estudante do Médio-Técnico em Desenvolvimento de Sistemas pela <a href="https://www.cps.sp.gov.br/etecs/etec-vasco-antonio-venchiarutti/">ETEC Vasco Antônio Venchiarutti</a>, com foco em desenvolvimento web e backend.  
   
